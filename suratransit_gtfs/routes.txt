@@ -1,0 +1,20 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_color,route_text_color
+mitradarat-5-jtm1,transjatim,Kor-JTM1,Kor-JTM1 (Sidoarjo via Surabaya - Gresik),Sidoarjo via Surabaya - Gresik,3,36780a,FFFFFF
+mitradarat-5-jtm2,transjatim,Kor-JTM2,Kor-JTM2 (Surabaya - Mojokerto),Surabaya - Mojokerto,3,0389d2,FFFFFF
+mitradarat-5-jtm3,transjatim,Kor-JTM3,Kor-JTM3 (Mojokerto - Gresik),Mojokerto - Gresik,3,E65100,FFFFFF
+mitradarat-5-jtm4,transjatim,Kor-JTM4,Kor-JTM4 (Gresik - Lamongan),Gresik - Lamongan,3,bc9e3e,FFFFFF
+mitradarat-5-jtm5,transjatim,Kor-JTM5,Kor-JTM5 (Surabaya - Bangkalan),Surabaya - Bangkalan,3,340c7e,FFFFFF
+mitradarat-5-jtm6,transjatim,Kor-JTM6,Kor-JTM6 (Sidoarjo - Mojokerto),Sidoarjo - Mojokerto,3,e8a3c2,FFFFFF
+mitradarat-5-jtm7,transjatim,Kor-JTM7,Kor-JTM7 (Terminal Lamongan - Terminal Paciran),Terminal Lamongan - Terminal Paciran,3,6b4d3d,FFFFFF
+mitradarat-5-mlg1,transjatim,Kor-MLG1,Kor-MLG1 (Terminal Hamid Rusdi - Terminal Batu),Terminal Hamid Rusdi - Terminal Batu,3,0849c0,FFFFFF
+mitradarat-5-jtml1,transjatim,Kor-JTML1,Kor-JTML1 (Gresik - Sidoarjo via Surabaya),Gresik - Sidoarjo via Surabaya,3,870f87,FFFFFF
+mitradarat-5-jtml4,transjatim,Kor-JTML4,Kor-JTML4 (Terminal Bunder (OD) - Terminal Paciran (OD)),Terminal Bunder (OD) - Terminal Paciran (OD),3,e147c5,FFFFFF
+mitradarat-3501-fd4,suroboyobus,Kor-FD4,Kor-FD4 (SIER - Kota Lama),SIER - Kota Lama,3,1f78b4,FFFFFF
+mitradarat-3501-fd7,suroboyobus,Kor-FD7,Kor-FD7 (Terminal Bratang - Halte Stasiun Pasar Turi),Terminal Bratang - Halte Stasiun Pasar Turi,3,5f78b1,FFFFFF
+mitradarat-3501-fd8,suroboyobus,Kor-FD8,Kor-FD8 (T.O.W - Halte UNESA),T.O.W - Halte UNESA,3,003476,FFFFFF
+mitradarat-3501-fd9,suroboyobus,Kor-FD9,Kor-FD9 (Terminal Menanggal - Terminal Manukan),Terminal Menanggal - Terminal Manukan,3,9e24e0,FFFFFF
+mitradarat-3501-fd10,suroboyobus,Kor-FD10,Kor-FD10 (Terminal Keputih - Bunguran),Terminal Keputih - Bunguran,3,c8b919,FFFFFF
+mitradarat-3501-fd11,suroboyobus,Kor-FD11,Kor-FD11 (Terminal Bratang - Shelter Bulak),Terminal Bratang - Shelter Bulak,3,3e3c3c,FFFFFF
+mitradarat-3501-fd12,suroboyobus,Kor-FD12,Kor-FD12 (Terminal Purabaya - KenPark),Terminal Purabaya - KenPark,3,ff52c8,FFFFFF
+mitradarat-3501-r1,suroboyobus,Kor-R1,Kor-R1 (Terminal Purabaya - Tanjung Perak),Terminal Purabaya - Tanjung Perak,3,e73d4a,FFFFFF
+mitradarat-3501-sbt,suroboyobus,Kor-SBT,Kor-SBT (Terminal Purabaya - Halte Alun-Alun Contong),Terminal Purabaya - Halte Alun-Alun Contong,3,FFC80F,FFFFFF

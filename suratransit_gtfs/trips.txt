@@ -1,0 +1,20 @@
+route_id,service_id,trip_id,trip_headsign,shape_id,direction_id
+mitradarat-5-jtm1,everyday,mitradarat-5-jtm1-trip1,Gresik,mitradarat-5-jtm1-shp,0
+mitradarat-5-jtm2,everyday,mitradarat-5-jtm2-trip1,Mojokerto,mitradarat-5-jtm2-shp,0
+mitradarat-5-jtm3,everyday,mitradarat-5-jtm3-trip1,Gresik,mitradarat-5-jtm3-shp,0
+mitradarat-5-jtm4,everyday,mitradarat-5-jtm4-trip1,Lamongan,mitradarat-5-jtm4-shp,0
+mitradarat-5-jtm5,everyday,mitradarat-5-jtm5-trip1,Bangkalan,mitradarat-5-jtm5-shp,0
+mitradarat-5-jtm6,everyday,mitradarat-5-jtm6-trip1,Mojokerto,mitradarat-5-jtm6-shp,0
+mitradarat-5-jtm7,everyday,mitradarat-5-jtm7-trip1,Terminal Paciran,mitradarat-5-jtm7-shp,0
+mitradarat-5-mlg1,everyday,mitradarat-5-mlg1-trip1,Terminal Batu,mitradarat-5-mlg1-shp,0
+mitradarat-5-jtml1,everyday,mitradarat-5-jtml1-trip1,Sidoarjo via Surabaya,mitradarat-5-jtml1-shp,0
+mitradarat-5-jtml4,everyday,mitradarat-5-jtml4-trip1,Terminal Paciran (OD),mitradarat-5-jtml4-shp,0
+mitradarat-3501-fd4,everyday,mitradarat-3501-fd4-trip1,Kota Lama,mitradarat-3501-fd4-shp,0
+mitradarat-3501-fd7,everyday,mitradarat-3501-fd7-trip1,Halte Stasiun Pasar Turi,mitradarat-3501-fd7-shp,0
+mitradarat-3501-fd8,everyday,mitradarat-3501-fd8-trip1,Halte UNESA,mitradarat-3501-fd8-shp,0
+mitradarat-3501-fd9,everyday,mitradarat-3501-fd9-trip1,Terminal Manukan,mitradarat-3501-fd9-shp,0
+mitradarat-3501-fd10,everyday,mitradarat-3501-fd10-trip1,Bunguran,mitradarat-3501-fd10-shp,0
+mitradarat-3501-fd11,everyday,mitradarat-3501-fd11-trip1,Shelter Bulak,mitradarat-3501-fd11-shp,0
+mitradarat-3501-fd12,everyday,mitradarat-3501-fd12-trip1,KenPark,mitradarat-3501-fd12-shp,0
+mitradarat-3501-r1,everyday,mitradarat-3501-r1-trip1,Tanjung Perak,mitradarat-3501-r1-shp,0
+mitradarat-3501-sbt,everyday,mitradarat-3501-sbt-trip1,Halte Alun-Alun Contong,mitradarat-3501-sbt-shp,0

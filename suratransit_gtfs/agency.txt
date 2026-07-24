@@ -1,0 +1,3 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang
+suroboyobus,Suroboyo Bus,https://dishub.surabaya.go.id/,Asia/Jakarta,id
+transjatim,Trans Jatim,https://dephub.go.id/,Asia/Jakarta,id
